@@ -6,7 +6,7 @@
 - [Material Look And Feel]()
 - [Material Theming]()
 - [Swing component supported]()
-- [Customize Matherial Theme]()
+- [Customize Material Theme]()
 - [Develop a new Theme]()
 - [Author]()
 - [Real uses]()
