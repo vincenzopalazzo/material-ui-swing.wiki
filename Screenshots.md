@@ -7,4 +7,4 @@
 ## JMarsDarkTheme
 ![Selection_071](https://i.ibb.co/TRp9wDx/Selection-084.png)
 
-Others screenshot you can found  [here](https://github.com/vincenzopalazzo/material-ui-swing/releases)
+You can found other screenshots [here](https://github.com/vincenzopalazzo/material-ui-swing/releases)
