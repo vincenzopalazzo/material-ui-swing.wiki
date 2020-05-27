@@ -3,10 +3,8 @@
 # Overview
 
 - [Introduction]()
-- [Material Look And Feel]()
+- [Component Supported]()
 - [Material Theming]()
-- [Swing component supported]()
-- [Customize Material Theme]()
 - [Develop a new Theme]()
 - [Author]()
 - [Real uses]()
