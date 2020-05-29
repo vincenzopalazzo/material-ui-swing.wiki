@@ -8,16 +8,18 @@ Material-UI-Swing supported the following components:
 - [Selection controls]()
   - [CheckBox]()
   - [RadioButton]()
-  - [ToggleButton]()
+  - [Toggle]()
      - [Switches]()
-     - []()
+     - [Toggle button]()
 - [Sliders]()
 - [Progress indicators]()
 - [Dialogs]()
+- [Divider]()
 - [Menus]()
 - [Lists]()
 - [Data tables]()
 - [Tree]()
+
 
 # Button
 
@@ -66,3 +68,69 @@ public class ContainedButtonUI extends MaterialButtonUI {
         super.borderEnabled = false;
     }
 ```
+
+## Using UIManager directly
+
+Swing L&F used a UIManager to configure all L&F propriety, material-ui-swing doesn't support all native constant at this time but we will want to improve the library to use the major native constant used inside this Swing API.
+
+```
+TODO CODE
+```
+
+## Using MaterialTheming System
+
+We speak more about MaterialTheming system in the next chapter ["Introducing to MaterialTheming System"](), but the library implement a personal theming system to configure the UIManager without use directly the UIManager.
+You can configure UIManager with the following propriety to have the "Material button contained style".
+
+You can create a personal theme with the following steps and inside it you can set the personal setting to have the "Contained material button" style.
+
+1. Create new class and this class should extend the [AbstractMaterialTheming](https://github.com/vincenzopalazzo/material-ui-swing/blob/master/src/main/java/mdlaf/themes/AbstractMaterialTheme.java)
+2. Implement your change inside the methods installColors().
+3. Override the get method to disable the border in buttons.
+4. Override your theme name.
+5. Change the theme inside the L&F.
+
+Explain previous passage with the code:
+
+1.
+
+```
+TODO code
+```
+
+2.
+
+```
+TODO CODE
+``
+
+3.
+
+```
+TODO CODE
+```
+
+4.
+
+```
+TODO CODE
+```
+
+5. 
+
+```
+TODO code
+```
+
+This list of examples explains the method of support from the library to change the style at the default style.
+
+For the rest of the session, we will post the actual component effect with the actual UIManager propriety.
+
+## Buttons
+
+UIManager buttons configurations, the
+
+```
+CODE
+```
+
