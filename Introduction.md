@@ -5,7 +5,7 @@
 <img src="https://raw.githubusercontent.com/vincenzopalazzo/material-ui-swing-donations/master/images/iconMaterialOfficial.png" />
 </div>
 
-Material-UI-Swing is a modern look-and-feel and it is possible to bring to Java Swing application a fresh style such as [material style](https://material.io/).
+Material-UI-Swing is a modern look-and-feel and it is possible to bring inside a Java Swing application a fresh style such as [material style](https://material.io/).
 
 ## Uses
 
