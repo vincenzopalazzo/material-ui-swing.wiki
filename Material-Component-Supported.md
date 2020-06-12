@@ -200,11 +200,15 @@ This list of examples explains the method of support from the library to change 
 
 For the rest of the session, we will post the actual component effect with the actual UIManager propriety.
 
-
+![](https://i.ibb.co/F0Bp9JL/Selection-097.png)
 
 ## Text Field
 
 For the following components, we will report only the style and the reference at the look and feel proprieties.
 
+![](https://i.ibb.co/yP0CvJ4/materialuiswing-textfield.png)
 
 
+## Selection controls
+
+![](https://i.ibb.co/kXjXT0X/materialuiswing-selectitems.png)
