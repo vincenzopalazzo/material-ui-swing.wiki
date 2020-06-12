@@ -73,9 +73,15 @@ public class ContainedButtonUI extends MaterialButtonUI {
 
 Swing L&F used a UIManager to configure all L&F propriety, material-ui-swing doesn't support all native constant at this time but we will want to improve the library to use the major native constant used inside this Swing API.
 
+```java
+   UIManager.put("Button[border].enable", false);
+   UIManager.put("Button[border].toAll", false); 
+   // Othes UIManager proprieties
 ```
-TODO CODE
-```
+All propriety supported inside the material-ui-swing.
+
+https://github.com/vincenzopalazzo/material-ui-swing/blob/b6332f7471f5157247b98d4d02bc9dd65e48c436/src/main/java/mdlaf/MaterialLookAndFeel.java#L244-L269
+
 
 ## Using MaterialTheming System
 
