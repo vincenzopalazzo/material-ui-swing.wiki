@@ -78,65 +78,133 @@ Swing L&F used a UIManager to configure all L&F propriety, material-ui-swing doe
    UIManager.put("Button[border].toAll", false); 
    // Othes UIManager proprieties
 ```
-All propriety supported inside the material-ui-swing.
-
-https://github.com/vincenzopalazzo/material-ui-swing/blob/b6332f7471f5157247b98d4d02bc9dd65e48c436/src/main/java/mdlaf/MaterialLookAndFeel.java#L244-L269
-
+You can found all proprieties supported inside the material-ui-swing [here](https://github.com/vincenzopalazzo/material-ui-swing/blob/b6332f7471f5157247b98d4d02bc9dd65e48c436/src/main/java/mdlaf/MaterialLookAndFeel.java#L244-L269
+).
 
 ## Using MaterialTheming System
 
-We speak more about MaterialTheming system in the next chapter ["Introducing to MaterialTheming System"](), but the library implement a personal theming system to configure the UIManager without use directly the UIManager.
+We speak more about MaterialTheming system in the next chapter ["Introducing to MaterialTheming System"](), but the library implements a personal theming system to configure the UIManager without use directly the UIManager.
 You can configure UIManager with the following propriety to have the "Material button contained style".
 
 You can create a personal theme with the following steps and inside it you can set the personal setting to have the "Contained material button" style.
 
-1. Create new class and this class should extend the [AbstractMaterialTheming](https://github.com/vincenzopalazzo/material-ui-swing/blob/master/src/main/java/mdlaf/themes/AbstractMaterialTheme.java)
+1. Create a new class and this class should extend the [AbstractMaterialTheming](https://github.com/vincenzopalazzo/material-ui-swing/blob/master/src/main/java/mdlaf/themes/AbstractMaterialTheme.java)
 2. Implement your change inside the methods installColors().
 3. Override the get method to disable the border in buttons.
-4. Override your theme name.
 5. Change the theme inside the L&F.
 
 Explain previous passage with the code:
 
 1.
 
-```
-TODO code
+```java
+import mdlaf.themes.AbstractMaterialTheme;
+
+public class CustomMaterialTheme extends AbstractMaterialTheme {
+
+    @Override
+    protected void installColor() {
+
+    }
+
+    @Override
+    public String getName() {
+        return "CustomMaterialTheme";
+    }
+}
 ```
 
 2.
 
+```java
+import mdlaf.themes.AbstractMaterialTheme;
+import mdlaf.utils.MaterialColors;
+
+public class CustomMaterialTheme extends AbstractMaterialTheme {
+
+    @Override
+    protected void installColor() {
+        this.backgroundPrimary = MaterialColors.COSMO_STRONG_GRAY;
+        this.highlightBackgroundPrimary = MaterialColors.COSMO_ORANGE;
+        this.textColor = MaterialColors.COSMO_BLACK;
+        //TODO You should be implement all propriety.
+        //Please use the JavaDoc to find all propriety.
+    }
+
+    @Override
+    public String getName() {
+        return "CustomMaterialTheme";
+    }
+}
 ```
-TODO CODE
-``
+
+You can find all propriety implemented inside the MaterialTheme [here](https://vincenzopalazzo.github.io/material-ui-swing/).
+
+You can also extend an existed theme and change only some proprieties.
 
 3.
 
-```
-TODO CODE
-```
+```java
+import mdlaf.themes.AbstractMaterialTheme;
+import mdlaf.utils.MaterialColors;
 
-4.
+public class CustomMaterialTheme extends AbstractMaterialTheme {
 
+    @Override
+    protected void installColor() {
+        this.backgroundPrimary = MaterialColors.COSMO_STRONG_GRAY;
+        this.highlightBackgroundPrimary = MaterialColors.COSMO_ORANGE;
+        this.textColor = MaterialColors.COSMO_BLACK;
+        //TODO You should be implement all propriety.
+        //Please use the JavaDoc to find all propriety.
+
+    }
+
+    //Implement Contained button style
+    //In most cases, the boolean values don't have proprieties but only a method
+    @Override
+    public boolean getButtonBorderEnable() {
+        return false;
+    }
+
+    @Override
+    public boolean getButtonBorderEnableToAll() {
+        return false;
+    }
+
+    @Override
+    public String getName() {
+        return "CustomMaterialTheme";
+    }
+}
 ```
-TODO CODE
-```
+In most cases, the boolean values don't have proprieties but only a method
+
+In this case, to change the propriety you should override the methods called `getButtonBorderEnableToAll` and `getButtonBorderEnable`.
 
 5. 
 
+Setting MaterialLookAndFeel with the your custom theme
+
+```java
+UIManager.setLookAndFeel(new MaterialLookAndFeel(new CustomMaterialTheme()));
 ```
-TODO code
-```
+
+Also, you can change the look and feel with the following code
+
+```java
+MaterialLookAndFeel.changeTheme(new CustomMaterialTheme());
+``` 
 
 This list of examples explains the method of support from the library to change the style at the default style.
 
 For the rest of the session, we will post the actual component effect with the actual UIManager propriety.
 
-## Buttons
 
-UIManager buttons configurations, the
 
-```
-CODE
-```
+## Text Field
+
+For the following components, we will report only the style and the reference at the look and feel proprieties.
+
+
 
